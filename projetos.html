@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Portfólio | Veja meus projetos</title>
+  <meta name="description" content="Projetos práticos, desafios de Front-end e 16 jogos educativos desenvolvidos por Mayara Barboza Silva no Programa Trilhas.">
+  <title>Projetos &amp; Desafios | Mayara Barboza Silva</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +20,7 @@
       gap: 4px;
       padding: 6px;
       text-align: center;
-      background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(240,230,245,0.7));
+      background: linear-gradient(135deg, rgba(255,255,255,0.92), rgba(240,230,245,0.75));
     }
     .project-banner-icon {
       font-size: 24px;
@@ -38,42 +39,111 @@
 </head>
 <body>
 
-  <main class="portfolio-container">
-    <!-- Link sutil de retorno -->
-    <div class="back-nav">
-      <a href="index.html" class="back-link" title="Voltar para a página inicial">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
-        Início
-      </a>
-    </div>
+  <main class="portfolio-container wide">
+    <!-- Navegação superior -->
+    <nav class="back-nav" aria-label="Navegação entre páginas">
+      <a href="index.html" class="back-link">🏠 Início</a>
+      <a href="sobre.html" class="back-link">👩‍💻 Sobre mim</a>
+      <a href="projetos.html" class="back-link active">🚀 Projetos</a>
+      <a href="trilha.html" class="back-link">📚 Jornada</a>
+      <a href="certificados.html" class="back-link">🎓 Certificados</a>
+    </nav>
 
-    <!-- Seção de Perfil (clicável para voltar ao início) -->
+    <!-- Seção de Perfil -->
     <header>
       <a href="index.html" class="profile-section" title="Voltar para o início">
         <div class="profile-avatar-wrapper">
           <img src="assets/profile.png" alt="Foto de Mayara Barboza Silva" class="profile-avatar">
         </div>
         <h1 class="profile-name">Mayara Barboza Silva</h1>
-        <p class="profile-role">Desenvolvedora Front-end no Programa Trilhas</p>
+        <p class="profile-role">Portfólio de Projetos, Desafios Práticos &amp; Aplicações Front-end</p>
       </a>
     </header>
 
-    <!-- Grid de Projetos: 4 Pastas de Jogos Educativos (Layout 2x2 do Figma) -->
-    <section class="projects-grid" aria-label="Lista de projetos desenvolvidos">
-      
+    <!-- =======================================================
+         SEÇÃO 1: DESAFIOS PRINCIPAIS DO PROGRAMA TRILHAS
+         ======================================================= -->
+    <div class="section-header-block">
+      <h2 class="section-heading">🏆 Desafios Oficiais — Programa Trilhas</h2>
+      <p class="section-subheading">Projetos completos desenvolvidos a partir de especificações reais de UX/UI no Figma e versionados com Git e GitHub.</p>
+    </div>
+
+    <section class="featured-projects-list" aria-label="Desafios principais do Programa Trilhas">
+
+      <!-- Desafio 2: Formulário com Validação -->
+      <article class="featured-card">
+        <div class="featured-card-top">
+          <div>
+            <span class="featured-tag collab">Desafio 2 • Projeto Colaborativo em Dupla</span>
+            <h3 class="featured-title">📋 Formulário de Inscrição &amp; Tela de Login com Validação</h3>
+          </div>
+        </div>
+        <p class="featured-desc">
+          Interface desenvolvida fielmente a partir do protótipo oficial no Figma para cadastro de participantes no Programa Trilhas. Implementa validação dinâmica no lado do cliente com JavaScript puro, exibindo feedback visual imediato e mensagens claras de erro abaixo dos campos obrigatórios quando regras de preenchimento não são atendidas. Desenvolvido em dupla com fluxo organizado de commits no GitHub.
+        </p>
+        <div class="tag-row">
+          <span class="tag-chip">HTML5 Semântico</span>
+          <span class="tag-chip">CSS3 &amp; Layout Figma</span>
+          <span class="tag-chip">JavaScript (Validação de Formulários &amp; DOM)</span>
+          <span class="tag-chip">Git &amp; Colaboração no GitHub</span>
+        </div>
+        <div class="card-actions-row">
+          <a href="https://github.com/mayarabarbosasilva1999-sudo/desafio-2-tela-de-login" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">
+            Ver Repositório no GitHub &nearr;
+          </a>
+        </div>
+      </article>
+
+      <!-- Desafio 1 & Final: Portfólio Profissional + 16 Jogos -->
+      <article class="featured-card">
+        <div class="featured-card-top">
+          <div>
+            <span class="featured-tag">Desafio 1 &amp; Desafio Final • Deploy em Produção</span>
+            <h3 class="featured-title">🌐 Portfólio Pessoal Front-end &amp; Plataforma de Jogos Educativos</h3>
+          </div>
+        </div>
+        <p class="featured-desc">
+          Aplicação multi-page responsiva construída a partir do Design System do Figma (gradiente mesh, tipografia Inter e arquitetura modular), evoluída no Desafio Final para apresentação profissional ao mercado. Reúne trajetória acadêmica, certificações, trilha formativa e 16 jogos educativos interativos com áudio sintetizado via Web Audio API.
+        </p>
+        <div class="tag-row">
+          <span class="tag-chip">HTML5</span>
+          <span class="tag-chip">CSS3 (Flexbox, Grid &amp; Variáveis)</span>
+          <span class="tag-chip">JavaScript ES6+</span>
+          <span class="tag-chip">Web Audio API</span>
+          <span class="tag-chip">GitHub Pages</span>
+        </div>
+        <div class="card-actions-row">
+          <a href="https://mayarabarbosasilva1999-sudo.github.io/portifolio-mayara/" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">
+            Acessar Site Publicado &nearr;
+          </a>
+          <a href="https://github.com/mayarabarbosasilva1999-sudo/portifolio-mayara" target="_blank" rel="noopener noreferrer" class="btn-card-action secondary">
+            Código no GitHub &nearr;
+          </a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- =======================================================
+         SEÇÃO 2: SUÍTE DE 16 JOGOS EDUCATIVOS INTERATIVOS
+         ======================================================= -->
+    <div class="section-header-block">
+      <h2 class="section-heading">🎮 Suíte de Jogos Educativos Interativos (16 Jogos)</h2>
+      <p class="section-subheading">Aplicações lúdicas em JavaScript puro para praticar lógica, manipulação do DOM, eventos e responsividade.</p>
+    </div>
+
+    <section class="projects-grid" aria-label="Categorias de jogos educativos">
       <!-- Pasta 1: Matemática -->
       <article class="project-card">
         <div class="project-thumbnail">
           <div class="project-banner-content">
             <span class="project-banner-icon">🔢</span>
             <span class="project-banner-title">Jogos de Matemática</span>
-            <span class="project-banner-sub">4 Jogos Educativos</span>
+            <span class="project-banner-sub">Tabuada • Soma • Frações • Padrões</span>
           </div>
         </div>
         <a href="matematica/index.html" class="project-link">
-          Acessar projeto &rarr;
+          Explorar 4 jogos &rarr;
         </a>
       </article>
 
@@ -83,11 +153,11 @@
           <div class="project-banner-content">
             <span class="project-banner-icon">📖</span>
             <span class="project-banner-title">Jogos de Português</span>
-            <span class="project-banner-sub">4 Jogos Educativos</span>
+            <span class="project-banner-sub">Caça-Palavras • Soletrando • Sinônimos • Quiz</span>
           </div>
         </div>
         <a href="portugues/index.html" class="project-link">
-          Acessar projeto &rarr;
+          Explorar 4 jogos &rarr;
         </a>
       </article>
 
@@ -97,11 +167,11 @@
           <div class="project-banner-content">
             <span class="project-banner-icon">🔬</span>
             <span class="project-banner-title">Jogos de Ciências</span>
-            <span class="project-banner-sub">4 Jogos Educativos</span>
+            <span class="project-banner-sub">Reciclagem • Planetas • Cadeia • Corpo Humano</span>
           </div>
         </div>
         <a href="ciencias/index.html" class="project-link">
-          Acessar projeto &rarr;
+          Explorar 4 jogos &rarr;
         </a>
       </article>
 
@@ -111,12 +181,89 @@
           <div class="project-banner-content">
             <span class="project-banner-icon">💻</span>
             <span class="project-banner-title">Jogos de Programação</span>
-            <span class="project-banner-sub">4 Jogos Educativos</span>
+            <span class="project-banner-sub">Labirinto • Binário • Quiz Web • Caça-Bugs</span>
           </div>
         </div>
         <a href="programacao/index.html" class="project-link">
-          Acessar projeto &rarr;
+          Explorar 4 jogos &rarr;
         </a>
+      </article>
+    </section>
+
+    <!-- =======================================================
+         SEÇÃO 3: PROJETOS GUIADOS & EXERCÍCIOS DE AULA
+         ======================================================= -->
+    <div class="section-header-block">
+      <h2 class="section-heading">🧪 Projetos Guiados &amp; Exercícios Práticos dos Módulos</h2>
+      <p class="section-subheading">Atividades técnicas e projetos desenvolvidos ao longo das aulas de HTML, CSS, JavaScript, TypeScript e React do Programa Trilhas.</p>
+    </div>
+
+    <section class="activities-grid" aria-label="Atividades e exercícios realizados durante as aulas">
+
+      <!-- Atividade PDF 1: Casa em Chamas -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">Módulo HTML5 • Aula 6</span>
+        </div>
+        <h3 class="activity-title">🔥 Desafio HTML: Casa em Chamas (Casa Virtual)</h3>
+        <p class="activity-desc">
+          Proposta prática de construção de um mini jogo textual de navegação utilizando exclusivamente recursos nativos do HTML. O jogador inicia na rua e navega de forma autônoma entre cômodos interconectados (sala, corredor, cozinha, banheiro e quartos) por meio de hiperlinks estruturados (portas e janelas) até concluir a missão de resgate.
+        </p>
+      </article>
+
+      <!-- Atividade PDF 2: Exercício Flexbox -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">Módulo CSS3 • Aula 8</span>
+        </div>
+        <h3 class="activity-title">🟦 Exercício Flexbox: Organizando Cubos</h3>
+        <p class="activity-desc">
+          Atividade prática que simula manutenção real de software em código legado: a partir de um arquivo <code>index.html</code> imutável contendo oito contêineres com quatro caixas internas cada, foram aplicadas soluções distintas de CSS Flexbox (direção, alinhamento, ordenação e distribuição espacial) sem alterar uma única linha do HTML original.
+        </p>
+      </article>
+
+      <!-- Projeto Guiado React: MakeItHappen -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">React + TypeScript</span>
+        </div>
+        <h3 class="activity-title">✅ MakeItHappen — Gerenciador de Tarefas (To-Do List)</h3>
+        <p class="activity-desc">
+          Aplicação componentizada em React com TypeScript desenvolvida nas aulas de Componentes, Hooks e Estado Local. Inclui componentes reutilizáveis (<code>TaskItem</code> e <code>TaskList</code>), CRUD completo com imutabilidade, validação de formulários e persistência de dados no navegador via <code>localStorage</code> e JSON.
+        </p>
+      </article>
+
+      <!-- Projeto Guiado React + APIs: MyGamesDiary -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">React + APIs REST</span>
+        </div>
+        <h3 class="activity-title">🎮 MyGamesDiary — Biblioteca e Catálogo de Jogos</h3>
+        <p class="activity-desc">
+          Projeto prático estruturado com Vite, TypeScript e Tailwind CSS para estudo de protocolo HTTP e integração Front-end com APIs. Contempla listagem com busca e filtros por status (enum), componentes <code>GameCard</code> e <code>GameLibrary</code>, rotas, validação com <strong>React Hook Form + Zod</strong> e operações completas de cadastro, edição e exclusão via API.
+        </p>
+      </article>
+
+      <!-- Calculadora & Temas -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">DOM &amp; Responsividade</span>
+        </div>
+        <h3 class="activity-title">🧮 Calculadora Interativa &amp; Tema Claro/Escuro</h3>
+        <p class="activity-desc">
+          Prática de construção de interface de calculadora com HTML e CSS, manipulação de eventos de formulário e DOM com JavaScript, abordagem <em>Mobile-First</em> e arquitetura de variáveis CSS (Custom Properties) para alternância entre tema claro e escuro.
+        </p>
+      </article>
+
+      <!-- Projetos UX/UI -->
+      <article class="activity-card">
+        <div class="activity-card-header">
+          <span class="activity-module-badge">Trilha UX/UI Design</span>
+        </div>
+        <h3 class="activity-title">🎨 Estudos de Caso &amp; Protótipos no Figma</h3>
+        <p class="activity-desc">
+          Série de 5 desafios práticos centrados no usuário: soluções comunitárias de sustentabilidade, modernização de atendimento com QR Code para restaurante local, protótipo de app de organização financeira e dashboard/landing page analítica sobre evasão escolar no Brasil.
+        </p>
       </article>
 
     </section>
@@ -124,21 +271,18 @@
     <!-- Ícones de Redes Sociais e Contato -->
     <footer class="social-footer">
       <div class="social-icons-row">
-        <!-- Link para GitHub -->
         <a href="https://github.com/mayarabarbosasilva1999-sudo" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
           <svg viewBox="0 0 24 24">
             <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
           </svg>
         </a>
 
-        <!-- Link para LinkedIn -->
         <a href="https://www.linkedin.com/in/mayara-barboza-silva-a03254346" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24">
             <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9m1.37 9.74v-8.37H5.1v8.37h2.73z"/>
           </svg>
         </a>
 
-        <!-- Link E-mail -->
         <a href="mailto:mayarabarbosasilva1999@gmail.com" class="social-icon" aria-label="E-mail de Contato" title="mayarabarbosasilva1999@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
